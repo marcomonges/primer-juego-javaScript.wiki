@@ -1,0 +1,1 @@
+![Imagen del tesoro](https://marcomonges.github.io/primer-juego-javaScript/img/treasuremap.png)
